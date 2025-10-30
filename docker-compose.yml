@@ -14,7 +14,7 @@ services:
       WAHA_DASHBOARD_ENABLED: "true"
       WHATSAPP_API_KEY: "9ef10289ff8347148b04b2a10b1554f9"
       WAHA_DASHBOARD_NO_PASSWORD: "true"
-      WHATSAPP_HOOK_URL: "http://host.docker.internal:5678/webhook/webhook"
+      WHATSAPP_HOOK_URL: "http://n8n:5678/webhook/webhook"
       WHATSAPP_DEFAULT_ENGINE: "GOWS"
       WHATSAPP_HOOK_EVENTS: "message"
     volumes:
@@ -28,8 +28,8 @@ services:
     platform: linux/amd64
     environment:
       N8N_PORT: 5678
-      N8N_HOST: "host.docker.internal"
-      WEBHOOK_URL: "http://host.docker.internal:5678"
+      N8N_HOST: "0.0.0.0"
+      WEBHOOK_URL: "http://n8n:5678"
       GENERIC_TIMEZONE: "America/Sao_Paulo"
       N8N_LOG_LEVEL: "debug"
       N8N_COMMUNITY_PACKAGES_ALLOW_TOOL_USAGE: "true"
